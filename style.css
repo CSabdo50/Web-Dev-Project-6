@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+    font-weight: bold;
+    font-family: "spinnaker";
+}
+#city{
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url("casablanca-image.webp");
+    background-size: cover;
+}
+.city-common{
+    border-radius: 8px;
+    padding: 5px 10px;
+    color: white;
+}
+.city-1{
+    background-color: #457B9D;
+}
+.city-2{
+   background-color: #1D3557;
+}
+#activity{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.activity-img{
+    border-radius: 50%;
+}
+#card{
+    margin-top: 30px;
+    width: 400px;
+    height: 250px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: row;
+    background-color: #457B9D;
+    padding: 10px 20px
+}
+.a{
+    border-bottom: 5px solid red ;
+}
